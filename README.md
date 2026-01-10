@@ -23,7 +23,7 @@ Current examples are:
 
 Note that original evasion capabilities in Crystal kit such as the Draugr implementation and sleep masking have been removed from the hook.c to keep this codebase clean and portable. If you wish to keep those features, you can add them back from the original copies in Crystal kit.
 
-You must select wininet as the http library to use when generating the beacon dll.
+You must select the appropriate http library winhttp/wininet as the http library to use when generating the beacon dll.
 
 The malleable profile this was tested with is provided in the repo - in theory (most) other malleable profiles should work but this template was tested using this profile (taken from GraphStrike).
 
